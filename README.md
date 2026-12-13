@@ -1,60 +1,29 @@
 # Hi, I'm Šimon Husák
 
-Full-stack developer focused on building real-world, production-ready systems.
+**Full-stack and AI product engineer.** I build and run products alone, from schema to production.
 
-Prague, Czechia | https://shusak.eu | simon@shusak.eu | [LinkedIn](https://linkedin.com/in/simonhusak)
+[shusak.eu](https://shusak.eu) | [CV](https://shusak.eu/cv) | [LinkedIn](https://www.linkedin.com/in/simonhusak/) | business@shusak.eu
 
----
+## What I'm building
 
-## About Me
+- **[assymt.com](https://assymt.com)**: AI stock-signal SaaS with paying subscribers. Co-founder and sole engineer. LLM pipelines write to a Neo4j knowledge graph, Stripe billing, 5,600+ automated tests.
+- **[netrack.app](https://netrack.app)**: net worth tracker with a production MCP server (101 tools), OAuth 2.1 and Postgres row level security. Listed in Interactive Brokers Client Portal.
+- **[lomto.eu](https://lomto.eu)**: online store shipping to 25 EU countries. Stripe, concurrency-safe stock handling in Postgres, real orders since launch.
+- **[osvcalc.cz](https://osvcalc.cz)**: free tax calculator for Czech freelancers with a public REST API and an open MCP server at `osvcalc.cz/api/mcp`.
 
-I'm a full-stack developer with international experience across startups and enterprise environments.
+More, with architecture notes: [shusak.eu](https://shusak.eu).
 
-I've worked on an **e-commerce** solution, a **production reservation system** with real-world integrations, internal tools with **REST APIs and SQL databases**, and a **web-based videoconferencing platform** at enterprise scale.
+## Public code
 
-I'm strongest when working across the stack, from backend architecture to frontend UX, and I'm comfortable owning projects end-to-end.
+Product code is private. These repositories are public:
 
----
+- [reservations](https://github.com/simonhusak/reservations): self-hosted reservation system with no overbooking under concurrency (Postgres advisory lock per day), a 100% coverage gate in CI and a hardened Docker Compose deployment.
+- [TicketsBooking](https://github.com/simonhusak/TicketsBooking): Laravel 13 event-ticket reservation API with overselling-safe concurrency.
+- [CirclesTangents](https://github.com/simonhusak/CirclesTangents): interactive canvas app that computes all common tangent lines of circles.
+- [NotesApp](https://github.com/simonhusak/NotesApp): small PHP and TypeScript code sample.
 
-## Tech Stack
+## Tech
 
-**Backend:** PHP (Symfony), Java (Spring), Next.js, TypeScript, REST APIs
+TypeScript, React, Next.js, PHP (Symfony), PostgreSQL, Stripe, OAuth 2.1, MCP, LLM pipelines (Claude, Gemini, n8n), Neo4j, Docker, Vercel. Full list in my [CV](https://shusak.eu/cv).
 
-**Frontend:** Svelte, React, Angular
-
-**Database:** SQL (advanced)
-
-**Other:** Linux / server administration, Git
-
----
-
-## Open Source
-
-### NotesApp
-https://github.com/simonhusak/NotesApp
-
-A simple open-source project used as a code sample. *Live projects on my website https://shusak.eu*
-
----
-
-## Certifications
-
-IBM: Artificial Intelligence Fundamentals, Data Fundamentals | Oracle: Database Foundations & SQL | EF SET: English C2 (82/100)
-
----
-
-## Languages
-
-Czech (native), English (C1+), Spanish, Russian
-
----
-
-## What I'm Focused On
-
-Building scalable backend systems, shipping production-ready full-stack apps, and growing projects beyond MVP into real products.
-
----
-
-## Let's Connect
-
-https://shusak.eu | simon@shusak.eu
+Czech (native), English (C1), Spanish (B2), Russian (B2).
